@@ -96,7 +96,7 @@ def download_models():
     """Download required Ollama models"""
     print("\n📥 Downloading Ollama models...")
     
-    models = ["llama3.1:8b", "nomic-embed-text"]
+    models = ["nomic-embed-text"]
     
     for model in models:
         if not run_command(f"ollama pull {model}", f"Downloading {model}"):
@@ -112,7 +112,6 @@ def main():
     steps = [
         ("Setting up Qdrant", setup_qdrant),
         ("Setting up Ollama", setup_ollama),
-        ("Downloading models", download_models),
     ]
     
     failed_steps = []
