@@ -1,0 +1,37 @@
+# FastAPI and core dependencies
+fastapi
+uvicorn
+python-dotenv
+pydantic
+python-multipart
+
+# AI and ML libraries
+sentence-transformers
+transformers
+torch
+huggingface-hub
+
+# Vector database and memory
+qdrant-client
+mem0ai
+
+# Web crawling and document processing
+crawl4ai
+PyMuPDF
+pdfplumber
+requests
+beautifulsoup4
+arxiv
+
+# Agno framework (you might need to install this separately)
+agno  # Install from source or PyPI when available
+
+# Ollama (optional, for local models)
+ollama
+
+# Additional utilities
+numpy
+pandas
+python-dateutil
+aiofiles
+httpx
